@@ -9,10 +9,8 @@ Mai-Tam Tran: Master of Science in Neurobiology.
 
 Please refer to the main code and .pdf for the specific contributions.
 
-Power BI report:
+Power BI report availabe at: https://app.powerbi.com/reportEmbed?reportId=8d9d6c44-75c1-442d-82c9-354ea43bf471&autoAuth=true&ctid=30a5145e-75bd-4212-bb02-8ff9c0ea4ae9
 
-<iframe title="Health Emotion Gap - World Happiness Report 2024 - Bescotti, Meyer, Tran" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=8d9d6c44-75c1-442d-82c9-354ea43bf471&autoAuth=true&ctid=30a5145e-75bd-4212-bb02-8ff9c0ea4ae9" frameborder="0" allowFullScreen="true"></iframe>
-
-Dashboard executive overview (partial view of the project made with PowerBI):
+Dashboard executive overview (partial preview of the project made with PowerBI):
 
 <img width="1282" height="737" alt="Bescotti, Meyer, Tam (2026) Health-Emotion-Gap 2024 PowerBI dashboard edited" src="https://github.com/user-attachments/assets/6918e504-f9f9-4666-9aba-61da8f222fce" />
